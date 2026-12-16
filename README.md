@@ -1,18 +1,17 @@
 # APL Logistics | Profitability Intelligence
 
-Unified Mentor Data Analyst Fellowship project by Mohd Danish.
+Unified Mentor Data Analyst Fellowship case study by Mohd Danish.
 
-- [Research paper (PDF)](research-paper.pdf): exploratory analysis, findings and recommendations.
-- app.py: Streamlit. Case results shows approved aggregate case findings; other pages demonstrate the same workflow on fully fabricated transaction records.
-- requirements.txt: application dependencies.
+- [Live dashboard](https://mohddanis-apl-profitability.streamlit.app/)
+- [Research paper (PDF)](research-paper.pdf)
 
-## Run locally
+The dashboard uses real aggregate findings from the official case. It compares customer groups, category and product performance, markets, regions, and discounts. The discount what-if is a fixed-volume accounting calculation, not a forecast.
+
+The public project contains fixed aggregate tables. Small groups are withheld, and no customer key, name, transaction row, or direct private source link is published. Customer rank views combine 100 customers per cohort. Individual rankings remain in the private evaluator package.
+
+Recorded net sales are after discounts; margin is recorded profit divided by net sales. Currency is unspecified. The source has no order dates, so charts are cross-sectional. These are fellowship case figures, not audited APL financial results.
+
+## Run it locally
 
     python -m pip install -r requirements.txt
     python -m streamlit run app.py
-
-## Analysis and limits
-
-Reconcile sales, discount and profit; compare weighted margin by customer, category and market; test mechanical changes in discounts at fixed volume. No date trend is claimed: the case file has no order date. Discount associations are descriptive, not causal. This is an educational case, not audited company reporting.
-
-The original case file, row-level extract, customer identifiers, and private access links are not included.
