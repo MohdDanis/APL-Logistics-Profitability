@@ -4,6 +4,7 @@ Unified Mentor Data Analyst Fellowship case study by Mohd Danish.
 
 - [Live dashboard](https://mohddanis-apl-profitability.streamlit.app/)
 - [Research paper (PDF)](research-paper.pdf)
+- [Executive summary for government stakeholders (PDF)](APL-Executive-Summary-Dec18-review.pdf)
 
 The dashboard uses real aggregate findings from the official case. It compares customer groups, category and product performance, markets, regions, and discounts. The discount what-if is a fixed-volume accounting calculation, not a forecast.
 
